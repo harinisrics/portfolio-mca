@@ -1,0 +1,323 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #EAE8E4;
+
+
+  color: #222;
+}
+
+/* Navbar */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: white;
+  flex-wrap: wrap;
+}
+
+.nav a {
+  margin-left: 15px;
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+/* Hero */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 50px 30px;
+  background: white;
+  flex-wrap: wrap;
+}
+
+.hero-text {
+  max-width: 500px;
+}
+
+.hero-text h1 {
+  font-size: 40px;
+}
+
+.hero-text span {
+  color: #5b5bf7;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: #5b5bf7;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+}
+.btn-outline {
+  background: transparent;
+  color: #5b5bf7;
+  border: 2px solid #5b5bf7;
+  margin-left: 10px;
+}
+
+
+.hero-img img {
+  max-width: 300px;
+  width: 100%;
+}
+
+/* Sections */
+section {
+  padding: 25px 20px;   /* was 40px, now reduced */
+  max-width: 900px;
+  margin: auto;
+}
+
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skills-list li {
+  background: white;
+  padding: 8px 12px;
+  border-radius: 5px;
+  list-style: none;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  margin-top: 15px;
+  border-radius: 8px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #222;
+  color: white;
+}
+
+/* 📱 Mobile Responsive */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-text h1 {
+    font-size: 30px;
+  }
+
+  .nav {
+    justify-content: center;
+    gap: 10px;
+  }}
+  /* Skills Grid */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 15px;
+  margin-top: 20px;
+}
+
+/* Skill Card */
+.skill-card {
+  background: white;
+  padding: 15px;
+  text-align: center;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Hover / Touch Effect */
+.skill-card:hover {
+  transform: translateY(-5px) scale(1.05);
+  background: #5b5bf7;
+  color: white;
+}
+
+/* Projects Grid */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+/* Project Card */
+.project-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  cursor: pointer;
+}
+
+/* Hover / Touch Effect (Same style as skills) */
+.project-card:hover {
+  transform: translateY(-5px) scale(1.03);
+  background: #5b5bf7;
+  color: white;
+}
+
+/* Make text inside turn white on hover */
+.project-card:hover h3,
+.project-card:hover p {
+  color: white;
+}
+
+/* Navbar */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #222;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+  color: #5b5bf7;
+}
+
+/* Resume Button in Navbar */
+.nav-btn {
+  padding: 8px 14px;
+  border-radius: 5px;
+  background: #5b5bf7;
+  color: white !important;
+}
+
+/* Mobile Responsive Navbar */
+@media (max-width: 768px) {
+  .nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+/* Simple Creative Contact */
+.contact-simple {
+  text-align: center;
+  padding: 50px 20px;
+  background: transparent;  /* or you can set a light color */
+}
+
+.contact-text {
+  max-width: 600px;
+  margin: 10px auto 20px;
+  color: #555;
+  font-size: 16px;
+}
+
+.contact-links {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.contact-links a {
+  text-decoration: none;
+  color: #2563eb;   /* change to your chosen color */
+  margin: 0 8px;
+  transition: color 0.3s ease;
+}
+
+.contact-links a:hover {
+  text-decoration: underline;
+}
+/* Dark mode styles */
+body.dark {
+  background-color: #0f172a;
+  color: #e5e7eb;
+}
+
+body.dark .nav {
+  background-color: #020617;
+}
+
+body.dark .project-card,
+body.dark .skill-card {
+  background-color: #020617;
+  color: #e5e7eb;
+  border: 1px solid #1e293b;
+}
+
+/* Toggle button style */
+.theme-btn {
+  background: none;
+  border: 1px solid #ccc;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+}
+/* ===== Dark mode navbar fix ===== */
+body.dark .nav {
+  background-color: #020617;   /* dark blue/black */
+  box-shadow: 0 2px 10px rgba(0,0,0,0.6);
+}
+
+body.dark .logo {
+  color: #ffffff;   /* make name visible */
+}
+
+body.dark .nav-links a {
+  color: #e5e7eb;   /* light text */
+}
+
+body.dark .nav-links a:hover {
+  color: #6366f1;   /* nice hover color */
+}
+
+/* Also fix toggle button visibility */
+body.dark .theme-btn {
+  color: #ffffff;
+  border-color: #ffffff;
+}
+
+
+
+
+
+
